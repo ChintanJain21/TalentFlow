@@ -540,7 +540,7 @@ const CandidatesList = () => {
     <div className="max-w-7xl mx-auto px-4 py-8 bg-gray-50 dark:bg-gray-900 min-h-screen transition-colors">
       
       {/* Enhanced Header */}
-      <div className="mb-8 flex justify-between items-start">
+      <div className="mb-8 flex flex-col sm:flex-row justify-between items-start gap-4">
         <div>
           <h1 className="text-3xl font-bold text-gray-900 dark:text-gray-50 mb-2">Candidates</h1>
           {filteredJobTitle ? (
@@ -672,7 +672,7 @@ const CandidatesList = () => {
               </div>
               
               {/* Enhanced Pagination */}
-              <div className="bg-gray-50 dark:bg-gray-700 px-6 py-4 border-t border-gray-200 dark:border-gray-600 flex items-center justify-between">
+              <div className="bg-gray-50 dark:bg-gray-700 px-6 py-4 border-t border-gray-200 dark:border-gray-600 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <div>
                   <p className="text-sm text-gray-700 dark:text-gray-300">
                     Showing <span className="font-medium">{(pagination.page - 1) * pagination.pageSize + 1}</span> to{' '}
