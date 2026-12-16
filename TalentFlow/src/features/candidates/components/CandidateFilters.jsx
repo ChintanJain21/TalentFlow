@@ -92,7 +92,7 @@ const CandidateFilters = ({
 
       {/* Active Filters Display */}
       {(search || jobFilter !== 'all' || (stageFilter && stageFilter !== 'all')) && (
-        <div className="flex items-center space-x-2 mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
+        <div className="flex flex-wrap items-center gap-2 mt-4 pt-4 border-t border-gray-200 dark:border-gray-700">
           <span className="text-sm font-medium text-gray-600 dark:text-gray-400">Active filters:</span>
           
           {search && (

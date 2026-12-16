@@ -349,12 +349,12 @@ const JobsBoard = () => {
         
         {/* Enhanced Header */}
         <div className="mb-8">
-          <div className="flex items-center justify-between mb-6">
+          <div className="flex flex-wrap items-center justify-between mb-6 gap-4">
             <div>
-              <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-50 mb-2">
+              <h1 className="text-2xl sm:text-4xl font-bold text-gray-900 dark:text-gray-50 mb-2">
                 Jobs Board
               </h1>
-              <div className="flex items-center space-x-4 text-gray-600 dark:text-gray-300">
+              <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-gray-600 dark:text-gray-300">
                 <span className="font-medium">Manage your job postings</span>
                 <div className="w-1 h-1 bg-gray-400 dark:bg-gray-500 rounded-full"></div>
                 <div className="flex items-center space-x-1">
@@ -368,7 +368,7 @@ const JobsBoard = () => {
               </div>
             </div>
 
-            <div className="flex items-center space-x-3">
+            <div className="flex flex-wrap items-center gap-3">
               <button
                 onClick={() => setReorderMode(!reorderMode)}
                 className={`px-5 py-3 rounded-xl font-bold transition-all duration-200 flex items-center space-x-2 border-2 ${
